@@ -1,0 +1,5 @@
+{
+  "name": "Gerador de Plano de Refeições IA",
+  "description": "Um planejador de refeições inteligente que cria planos de refeições semanais personalizados e listas de compras com base em suas preferências alimentares e alergias usando a API Gemini.",
+  "requestFramePermissions": []
+}
